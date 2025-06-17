@@ -1,2 +1,18 @@
-hello world""
-hello lic
+上节课工具
+    进度条程序
+    git工具
+gdb调试
+    gdb和windows调试的操作方式一定有区别
+    gdb和linux调试的思路没有区别-->命令行调试 要求常见的调试命令会
+默认情况下 gbd无法对现在发行的程序进行调试
+    gcc/g++默认就是release版本，无法进行调试。（gcc默认行为是动态链接/默认是release) (vim默认就是命令行模式)
+    debug:
+    release:
+    为什么要有这两个版本呢？程序员需要调试
+                            用户关心软件好用不          release<debu
+readelf 是一个专门用于分析 ELF 文件格式（Executable and Linkable Format）的命令行工具。
+ELF 是 Linux 下常见的可执行文件、目标文件（.o）、共享库（.so）格式。
+ELF 文件格式（Executable and Linkable Format）
+
+gdb调试需要给编译器添加-g标识 让编译器一debug发布  -g Generate debugging information
+
