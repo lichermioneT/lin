@@ -9,3 +9,34 @@
     内核数据结构 + 进程对应的磁盘代码 == 进程
 
 数据管理：先描述 + 后组织。
+
+进程状态：
+    运行，新建，就绪，挂起，阻塞，等待，停止，挂机，死亡等
+进程为什么这么多状态就是为了满足不同场景的需要。
+一个CPU一个运行队列    
+让进程入对列，将该进程的task_struct{} 结构体对象（PCB）放入运行的队列中！   (举个例子：投简历在系统排(PCB)队，选择简历找到你，交给面试官)
+运行队列， CPU虽然很笨，但是速度很快，运行状态。运行状态在运行队列里面就是。
+阻塞状态，                                                                  ：(简历放到人才存储库)
+都是对task_struct{}对象放到不同的队列中！
+
+1 普通的操作系统层面如何理解上面的概念
+
+    操作系统：struct div_keyboard{task_struct* wait_queue}  struct dev_display{task_struct* wait_queue} struct  struct dev_net{task_struct* wait_queue} struct dev_discard{task_struct* wait_queue}  struct  dev_disk{}
+
+    struct runquene{task_struct *head;  }                struct task_struct{
+                                                                              进程的所有属性
+                                                                            }
+            
+    驱动：
+    硬件：键盘，显示器，网卡，显卡，磁盘。 硬件很慢，相比较CPU。但是进程 或多或少都要访问硬件。但是硬件设备不多。
+2 linux是如何
+
+
+
+
+总结：
+    1.一个CPU一个运行队列
+    2.让进程入队列，本质：将该进程的task_struct{}结构体对象放入运行队列中！
+    3.进程PCB在runquene,就是运行状态，不是这个进程在运行才是运行状态。      状态-->进程内部的属性-->task_struct{}-->
+    4.不要只认为，你的进程只会等待（占用）CPU资源，你的进程，也很可能随时随地的要外设资源！！
+    5.所谓的进程不同状态，本质就是进程在不同的队列中，等待资源！R就是等待CPU，阻塞就是等待外设。
