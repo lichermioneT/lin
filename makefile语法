@@ -1,8 +1,0 @@
-
-target: prerequisites
-	commands
-
-.PHONY: clean
-clean:
-	rm -f *.o main
-
