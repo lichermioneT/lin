@@ -108,8 +108,20 @@ shell外壳统称。
 bash特例
 
 权限
+root 用户 超级管理员---密码保存好
+普通用户--受权限管理的
+后面使用普通用户
 
+root密码和普通用户密码一样，su切换的时候随便换。substitute user 或 switch user
+su
+su -
+logout 退出
+ctrl + d 退出
 
+root变成普通用户
+su + 普通用户名
+
+sudo 提权
 
 
 
