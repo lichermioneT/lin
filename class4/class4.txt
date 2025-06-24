@@ -1,0 +1,3 @@
+yum:yum
+    是的，你可以把 yum（Yellowdog Updater, Modified） 理解为 CentOS（以及 RHEL 系列）的“命令行软件商店”，
+    它的作用和手机、Windows/mac 的应用商店非常类似。
