@@ -32,9 +32,9 @@ su = substitute user（替代用户）
     所属组：想把我的文件给那些人看
     其他人：剩下的人都不能看。
 
-    r:读
-    w：写
-    x：执行权限
+    r:读,读取文件的内容，cat less more,
+    w：写 重定向输入信息
+    x：执行权限，二进制指令
     
    -rw-r--r-- 1 root root 1306 Jun 24 19:43 class5.txt
   文件类型：linux不靠后缀区分文件类型。仅仅是给用户作为提示使用的。
@@ -42,17 +42,47 @@ su = substitute user（替代用户）
   d目录文件 c字符设备 b块设备，p管道 文件，l链接文件
     gcc等工具对文件后缀有需求。   
     
+    chmod u g o +- rwx 文件
+    chmod 777 文件
+    chmod a+rwx 文件
+    
+    sudo chown lic test.txt
+    文件的拥有者给别人，用root强制给 
+    sudo chgrp lic test.txt
+    sudo chown lic:lic test.txt
+    rwx 421
+
+
+
 
   
 
 
 为什么要有权限
-
+    便于系统进行安全管理的
 
 
 如何操作权限呢
+    权限够用就行，不是越大越好的。
+
+linux规定目录起始权限是777
+linux规定文件起始权限是666
+    系统会配置好umask文件，凡是在umask的权限，都必须在起始权限中去掉
+
+umask 规定权限
 
 
+
+
+
+
+
+
+
+
+
+
+file 文件
 
 
 
