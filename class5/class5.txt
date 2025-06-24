@@ -52,7 +52,9 @@ su = substitute user（替代用户）
     sudo chown lic:lic test.txt
     rwx 421
 
-
+    rwx;r读取文件所有的内容
+    x权限就是进入.
+    w能不能再里面创建文件。
 
 
   
