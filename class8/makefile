@@ -1,2 +1,2 @@
-tesc:test.c
-	gcc test.c
+mycoe:my:wq
+
