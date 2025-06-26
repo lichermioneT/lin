@@ -1,7 +1,5 @@
-mytest: test.c
-	gcc -o test test.c
-
-.PHONY: clean
+mypro:mypro.c
+	gcc -o mypro mypro.c
+.PHONT:clean
 clean:
-	rm -rf test
-
+	rm -rf mypro
