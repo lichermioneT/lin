@@ -1,2 +1,6 @@
-mytest:test.c
-	gcc -o test test.c
+mytest:proc.c
+	gcc -o test proc.c
+
+.PHONY:clean
+clean:
+	rm -rf test

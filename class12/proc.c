@@ -1,8 +1,6 @@
 #include <stdio.h>
 #include <unistd.h>
 
-
-
 int main()
 {
 
@@ -18,6 +16,7 @@ int main()
     {
         while(1)
         {
+            //  child
             printf("我是子进程，pid:%d, ppid:%d\n", getpid(), getppid());
             sleep(1);
         }
@@ -26,7 +25,7 @@ int main()
     {
         while(1)
         {
-            
+            // parent
             printf("我是父进程，pid:%d, ppid:%d\n", getpid(), getppid());
             sleep(3);
         }
