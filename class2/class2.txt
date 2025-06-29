@@ -110,6 +110,13 @@ acccess:最近一次读取文件的内容时间，cat,less,more
 modify:最近一次修改文件的内容时间，echo
 change:最近一次修改文件的属性时间
 
+| 时间戳     | 英文名称        | 中文含义                           | 常见影响操作                                      |
+| ------- | ----------- | ------------------------------ | ------------------------------------------- |
+| `atime` | access time | 最近一次**读取**文件内容时间               | `cat`、`less`、`more`、`head`、`tail` 等         |
+| `mtime` | modify time | 最近一次**修改文件内容**时间               | `echo "xxx" > file`、`vim`、`nano`、`sed -i` 等 |
+| `ctime` | change time | 最近一次**修改文件元数据**时间（包括权限、所有者、内容） | `chmod`、`chown`、`echo "xxx" > file` 等       |
+
+
 touch 同名文件修改文件的access,modify时间
 这会更新 Access 和 Modify 时间，但 不修改文件内容。因为时间属性变了，所以也会更新 Change 时间。
 
