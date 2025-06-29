@@ -5,6 +5,7 @@
 int main()
 {
 
+/*
     pid_t id = fork();
     if(id == 0)
     {
@@ -20,7 +21,18 @@ int main()
             sleep(1);
         }
     }
-
+*/
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
+    printf("hello debug\n");
 
     return 0;
 }

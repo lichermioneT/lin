@@ -1,5 +1,5 @@
 myprocess:myprocess.c
-	gcc -o $@ $^ -g
+	gcc -o $@ $^ -g 
 
 .PHONY:clean
 clean:
