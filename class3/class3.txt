@@ -104,5 +104,6 @@ done > test.txt
 linux是一个企业后端的服务器，上面会部署很多重要的服务，mysql数据库。
 
 sudo==superuser do
-
+提权
+su -切换用户
 
