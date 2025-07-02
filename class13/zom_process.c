@@ -9,6 +9,7 @@ int main()
     
     if(id == 0)
     {
+        // child
         printf("i am a child process,id: %d, ppid: %d\n", getpid(), getppid());
         sleep(5);
         exit(1);
@@ -18,6 +19,7 @@ int main()
     {
         while(1)
         {
+            // parent
             printf("i am a  parent  process,id: %d, ppid: %d\n", getpid(), getppid());
             sleep(1);
         }
